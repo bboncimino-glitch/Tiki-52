@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiki Dock 52 | Waterfront Dining</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav style="background: white; padding: 20px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+        <h2 style="color: #006D77;">TIKI DOCK 52</h2>
+    </nav>
+    <header style="padding: 100px 20px; text-align: center; background: #006D77; color: white;">
+        <h1>Escape to the Ultimate Waterfront Tiki Experience</h1>
+        <p>Fresh seafood, handcrafted cocktails, and live music.</p>
+    </header>
+    <section style="padding: 50px 20px; text-align: center;">
+        <h2>Fresh Flavors, Island Style</h2>
+        <p>Mahi Tacos • Coconut Shrimp • Signature Burgers</p>
+    </section>
+</body>
+</html>
